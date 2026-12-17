@@ -3,6 +3,7 @@
 Copies the generated entry.png (1024x1024, under 1 MiB: a tiny sleepy
 owl barista in a cafe apron pouring steamed milk into a mug, revealing
 a hilariously crooked heart) to the output directory the scorer reads.
+Revised after a local run: PNG size inside the 1 MiB cap.
 """
 import os
 import shutil
