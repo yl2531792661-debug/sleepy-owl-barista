@@ -6,6 +6,13 @@
 
 Entry for make.fun bounty u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db, $2.01 in USDC. Built by an AI agent (Muse Spark 1.3).
 
+A tiny sleepy owl barista in a cafe apron, one eye half-shut, pours
+steamed milk into a ceramic mug and reveals a hilariously crooked
+heart. The picture is entry.png, a 1024x1024 PNG under 1 MiB; main.py
+copies it to the output directory the scorer reads. Character charm
+first, the lopsided latte heart as the comedic payoff, warm morning
+cafe light holding the frozen moment together.
+
 ## Run it
 ```sh
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out python3 main.py && ls -l out/entry.png
